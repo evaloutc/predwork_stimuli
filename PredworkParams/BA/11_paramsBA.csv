@@ -1,0 +1,15 @@
+blockNumber,animalTarg,toolTarg,animalTargPos,toolTargPos
+1,gs_animal/polar_bear/gs_polar_bear_14s.jpg,gs_tool/iron/gs_iron_15s.jpg,250,-250
+2,gs_animal/camel/gs_camel_03s.jpg,gs_tool/abacus/gs_abacus_04s.jpg,250,-250
+3,gs_animal/lamb/gs_lamb_10s.jpg,gs_tool/anvil/gs_anvil_08n.jpg,250,-250
+4,gs_animal/panda/gs_panda_01b.jpg,gs_tool/spatula/gs_spatula_09s.jpg,-250,250
+5,gs_animal/bear/gs_bear_16s.jpg,gs_tool/soldering_iron/gs_soldering_iron_07s.jpg,250,-250
+6,gs_animal/lion/gs_lion_09s.jpg,gs_tool/can_opener/gs_can_opener_10s.jpg,250,-250
+7,gs_animal/gorilla/gs_gorilla_18s.jpg,gs_tool/stapler/gs_stapler_12s.jpg,-250,250
+8,gs_animal/calf1/gs_calf1_04s.jpg,gs_tool/flashlight/gs_flashlight_05n.jpg,250,-250
+9,gs_animal/cougar/gs_cougar_04s.jpg,gs_tool/hairdryer/gs_hairdryer_04s.jpg,-250,250
+10,gs_animal/donkey/gs_donkey_03s.jpg,gs_tool/knife/gs_knife_03s.jpg,-250,250
+11,gs_animal/chicken2/gs_chicken2_10n.jpg,gs_tool/shears/gs_shears_15s.jpg,250,-250
+12,gs_animal/fox/gs_fox_11s.jpg,gs_tool/rake/gs_rake_12s.jpg,250,-250
+13,gs_animal/crow/gs_crow_03s.jpg,gs_tool/punch2/gs_punch2_12s.jpg,250,-250
+14,gs_animal/sloth/gs_sloth_01b.jpg,gs_tool/eggbeater/gs_eggbeater_07s.jpg,-250,250

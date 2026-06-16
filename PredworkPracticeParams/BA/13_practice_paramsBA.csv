@@ -1,0 +1,3 @@
+blockNumber,animalTarg,toolTarg,animalTargPos,toolTargPos
+1,gs_animal/fox/gs_fox_14s.jpg,gs_tool/iron/gs_iron_04s.jpg,-250,250
+2,gs_animal/chicken2/gs_chicken2_07s.jpg,gs_tool/flashlight/gs_flashlight_07s.jpg,-250,250

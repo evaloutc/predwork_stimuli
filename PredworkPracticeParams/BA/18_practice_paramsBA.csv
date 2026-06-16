@@ -1,0 +1,3 @@
+blockNumber,animalTarg,toolTarg,animalTargPos,toolTargPos
+1,gs_animal/donkey/gs_donkey_12s.jpg,gs_tool/abacus/gs_abacus_08s.jpg,-250,250
+2,gs_animal/lamb/gs_lamb_12s.jpg,gs_tool/shears/gs_shears_05s.jpg,-250,250
